@@ -1,0 +1,6 @@
+# The binary that `go build` writes.
+/citsci-federation-example
+# What a local run of the Conformance Suite leaves.
+/conformance-ca/
+/conformance-results/
+/conformance-run/
