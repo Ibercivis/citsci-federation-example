@@ -46,7 +46,7 @@ jobs:
           go-version-file: go.mod
 
       - id: suite
-        uses: Ibercivis/citsci-federation/conformance@conformance-v0.3.7
+        uses: Ibercivis/citsci-federation/conformance@conformance-v0.3.8
         with:
           descriptor: conformance/descriptor.ts
           start: ./conformance/start.sh
